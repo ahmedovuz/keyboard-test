@@ -1,0 +1,67 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI";
+  background: radial-gradient(circle, #111827, #050816);
+  color: white;
+}
+
+.app {
+  text-align: center;
+  padding: 20px;
+}
+
+h1 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  opacity: 0.9;
+}
+
+/* keyboard layout */
+.keyboard {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.row {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+}
+
+/* 3D KEY STYLE */
+.key {
+  padding: 12px;
+  min-width: 40px;
+  border-radius: 10px;
+
+  background: linear-gradient(145deg, #1f2937, #111827);
+  box-shadow:
+    4px 4px 10px #0a0f1c,
+    -4px -4px 10px #1f2937;
+
+  border: 1px solid rgba(255,255,255,0.08);
+  user-select: none;
+
+  transition: 0.15s;
+  text-transform: lowercase;
+  font-size: 12px;
+}
+
+/* pressed 3D effect */
+.key.active {
+  transform: translateY(3px);
+  background: linear-gradient(145deg, #8b5cf6, #06b6d4);
+  box-shadow:
+    inset 3px 3px 8px rgba(0,0,0,0.5),
+    0 0 20px rgba(139,92,246,0.6);
+}
+
+/* sizes */
+.wide {
+  min-width: 80px;
+}
+
+.space {
+  min-width: 300px;
+}    
